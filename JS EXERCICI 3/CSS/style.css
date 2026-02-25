@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+main {
+    display: grid;
+    width: 80%;
+    margin-inline: auto;
+    grid-template-columns: auto auto;
+    gap: 40px;
+}
+
+p {
+    padding-top: 30px;
+}
+
+.tarjeta-arriba-izquierda {
+    background-color: red;
+    display: block;
+    border: 1px solid black;
+    height: 300px;
+    text-align: center;
+    padding: 20px;
+}
+
+.tarjeta-arriba-derecha {
+    background-color: orange;
+    display: block;
+    border: 1px solid black;
+    height: 300px;
+    text-align: center;
+    padding: 20px;
+}
+
+.tarjeta-abajo-izquierda {
+    background-color: yellow;
+    display: block;
+    border: 1px solid black;
+    height: 300px;
+    text-align: center;
+    padding: 20px;
+}
+
+.tarjeta-abajo-derecha {
+    background-color: green;
+    display: block;
+    border: 1px solid black;
+    height: 300px;
+    text-align: center;
+    padding: 20px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: 1px solid black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 3px;
+    display: block;
+    position: relative;
+    left: 400px;
+    top: -25px;
+}
